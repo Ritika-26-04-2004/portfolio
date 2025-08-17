@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritika Rimjhim Pani - Portfolio</title>
+<style>
+  /* Reset & Fonts */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: 'Poppins', sans-serif; background: #f4f7fa; color: #333; line-height: 1.6; }
+  a { text-decoration: none; color: #4f46e5; }
+
+  /* Header */
+  header { background: linear-gradient(135deg, #4f46e5, #8b5cf6); color: #fff; text-align: center; padding: 4rem 1rem; }
+  header h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.2rem; margin-bottom: 0.5rem; }
+  header a { color: #fff; margin: 0 0.5rem; transition: opacity 0.3s; }
+  header a:hover { opacity: 0.8; }
+
+  /* Sections */
+  section { max-width: 1000px; margin: 3rem auto; padding: 0 1rem; }
+  h2 { font-size: 2rem; color: #4f46e5; margin-bottom: 1.5rem; border-bottom: 3px solid #4f46e5; display: inline-block; padding-bottom: 0.3rem; }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .project { background: #fff; padding: 1.5rem; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+  .project:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+  .project h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: #1e1b4b; }
+  .project p { font-size: 0.95rem; margin-bottom: 0.5rem; }
+  .project a { margin-right: 0.5rem; font-weight: 600; }
+
+  /* Skills */
+  .skills { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .skill { background: linear-gradient(135deg,#c4b5fd,#a78bfa); color: black; padding: 0.6rem 1rem; border-radius: 20px; font-weight: 600; font-size: 0.95rem; }
+
+  /* Contact */
+  .contact a { font-weight: 600; margin-right: 1rem; }
+
+  /* Footer */
+  footer { text-align: center; background: #111827; color: #ccc; padding: 1.5rem; margin-top: 3rem; }
+
+  /* Responsive */
+  @media(max-width:768px){ header h1 { font-size:2.2rem; } h2 { font-size:1.7rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ritika Rimjhim Pani</h1>
+  <p>Full-Stack Developer (Node.js • Express.js • JavaScript)</p>
+  <p>Email: <a href="mailto:rimjhimritika04@gmail.com">rimjhimritika04@gmail.com</a></p>
+  <p>
+    <a href="https://github.com/Ritika-26-04-2004" target="_blank">GitHub</a> | 
+    <a href="https://www.linkedin.com/in/ritika-rimjhim-14676b2b9" target="_blank">LinkedIn</a>
+  </p>
+</header>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>CozyStay</h3>
+      <p>Full-stack accommodation platform with AI Trip Planner, property management, and personalized travel experience.</p>
+      <p><strong>Tech:</strong> Node.js, Express, MongoDB, EJS, Cloudinary</p>
+      <p><a href="https://cozystay-oc0b.onrender.com" target="_blank">Live Demo</a> | <a href="https://github.com/Ritika-26-04-2004/cozyStay.git" target="_blank">Code</a></p>
+    </div>
+    <div class="project">
+      <h3>Blog Management Application</h3>
+      <p>CRUD application for creating, reading, updating, and deleting blog posts.</p>
+      <p><strong>Tech:</strong> Node.js, Express.js, EJS</p>
+      <p><a href="https://blog-management-quora.onrender.com" target="_blank">Live Demo</a> | <a href="https://github.com/Ritika-26-04-2004/BLOG-MANAGEMENT-QUORA-.git" target="_blank">Code</a></p>
+    </div>
+    <div class="project">
+      <h3>Book Review System</h3>
+      <p>Manage books and reviews with authentication.</p>
+      <p><strong>Tech:</strong> Node.js, Express.js</p>
+      <p><a href="https://github.com/Ritika-26-04-2004/Book-review-system.git" target="_blank">Code</a></p>
+    </div>
+    <div class="project">
+      <h3>Tic-Tac-Toe</h3>
+      <p>Interactive browser game built with HTML, CSS, and JavaScript.</p>
+      <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+      <p><a href="https://github.com/Ritika-26-04-2004/Tictactoe-game.git" target="_blank">Code</a></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">JavaScript (ES6+)</div>
+    <div class="skill">Node.js, Express.js, MongoDB</div>
+    <div class="skill">Java</div>
+    <div class="skill">REST APIs</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">Render / Vercel / GitHub Pages</div>
+    <div class="skill">Cloudinary</div>
+    <div class="skill">AI Integration</div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p class="contact">Open to internships and roles in backend/full stack development. Reach out via email or GitHub.</p>
+  <p class="contact"><a href="mailto:rimjhimritika04@gmail.com">Email Me</a> | <a href="https://github.com/Ritika-26-04-2004" target="_blank">GitHub</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Ritika Rimjhim Pani</p>
+</footer>
+
+</body>
+</html>
